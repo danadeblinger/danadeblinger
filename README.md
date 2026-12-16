@@ -8,7 +8,7 @@ software.
 
 - Soporte IT e infraestructura: FortiGate, Active Directory, Microsoft 365,
   Veeam, Zabbix
-- Automatización de tareas con scripts [PowerShell/Python]
+- Automatización de tareas con scripts PowerShell y Python
 - Desarrollo de aplicaciones móviles con Python (Kivy) y TypeScript (Expo)
 - En la facultad: algoritmos, estructuras de datos, programación orientada a
   objetos e ingeniería de software
