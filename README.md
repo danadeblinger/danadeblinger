@@ -20,16 +20,12 @@ Python · Java · JavaScript · C++ · TypeScript · SQL · PowerShell · Git ·
 <!--
 ## Proyectos destacados
 
-- **[Nombre del juego tipo Mario argentino]**: [una línea]. [Link al repo]
-- **[Nombre del Tower Defense]**: [una línea]. [Link al repo]
-- **[Nombre del repo de scripts]**: automatización del alta de usuarios en
+- **Oid Mortales:**: Desarrollo de una aplicación web full-stack con Node.js, Express y PostgreSQL, implementando una API REST y operaciones CRUD. [Link al repo]
+- **Bastión Argento**: Desarrollo de un videojuego Tower Defense en Java con JavaFX, aplicando arquitectura MVC, programación orientada a objetos y procesamiento de XML. [Link al repo]
+- **Stardew Valley**: Desarrollo de un videojuego multijugador en C++ con SDL2, implementando una arquitectura cliente-servidor con sockets, concurrencia, sincronización y gestión de hilos.
+- **Automatizaciones IT**: automatización del alta de usuarios en
   Microsoft 365 y Active Directory a partir de un CSV. [Link al repo]
 -->
-
-## Ahora estoy
-
-- Cursando Ingeniería en Informática (UBA)
-- [Algo que estés aprendiendo o armando]
 
 ## Contacto
 
